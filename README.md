@@ -19,7 +19,7 @@ Self-service tool to activate and deactivate eligible Azure Resource roles (subs
 
 | Script | Purpose |
 |--------|---------|
-| `PIM-Azure-Resources-SelfActivate.ps1` | Manage Azure Resource PIM roles (Subscriptions, Resource Groups, Resources) |
+| `Azure-PIM.ps1` | Manage Azure Resource PIM roles (Subscriptions, Resource Groups, Resources) |
 
 ## Requirements
 
@@ -42,7 +42,7 @@ Self-service tool to activate and deactivate eligible Azure Resource roles (subs
 ## Usage
 
 ```powershell
-.\PIM-Azure-Resources-SelfActivate.ps1
+.\Azure-PIM.ps1
 ```
 
 ## Keyboard Controls
